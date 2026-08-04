@@ -115,7 +115,7 @@ dataset/
 
 ---
 
-# 📥 Dataset
+# Dataset
 
 This project uses a fruit image dataset from **Kaggle**.
 
@@ -238,7 +238,7 @@ Following this structure allows the project to work seamlessly with `torchvision
 
 ---
 
-# 🚀 Installation
+# Installation
 
 Clone the repository
 
@@ -260,7 +260,7 @@ pip install -r requirements.txt
 
 ---
 
-# 🏋️ Training
+# Training
 
 Train the model using:
 
@@ -283,7 +283,7 @@ best_model.pth
 
 ---
 
-# 📊 Evaluation
+# Evaluation
 
 Run:
 
@@ -302,7 +302,7 @@ This script provides:
 
 ---
 
-# 🔍 Prediction
+# Prediction
 
 Run:
 
@@ -345,7 +345,7 @@ Strawberry     0.33%
 
 ---
 
-# 🧠 Transfer Learning Strategy
+# Transfer Learning Strategy
 
 This project uses **Feature Extraction**.
 
@@ -366,7 +366,7 @@ This approach is effective for smaller datasets and significantly reduces traini
 
 ---
 
-# 📈 Learning Objectives
+# Learning Objectives
 
 This project demonstrates:
 
@@ -381,7 +381,7 @@ This project demonstrates:
 
 ---
 
-# 📚 Future Improvements
+# Future Improvements
 
 - Fine-Tuning ResNet18
 - EfficientNet Implementation
@@ -397,7 +397,7 @@ This project demonstrates:
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **Jemelrey D. Abastillas**
 
@@ -407,7 +407,7 @@ Passionate about Artificial Intelligence, Machine Learning, Robotics, and Embedd
 
 ---
 
-# ⭐ Acknowledgements
+# Acknowledgements
 
 - PyTorch
 - Torchvision
