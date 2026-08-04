@@ -243,7 +243,7 @@ Following this structure allows the project to work seamlessly with `torchvision
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fruit-classifier-resnet18.git
+git clone https://github.com/jembilog/fruit-classifier-resnet18.git
 ```
 
 Go to the project
