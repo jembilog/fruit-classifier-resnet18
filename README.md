@@ -122,7 +122,7 @@ This project uses a fruit image dataset from **Kaggle**.
 **Download the dataset here:**
 
 > 🔗 **Kaggle Dataset:**  
-> **https://www.kaggle.com/YOUR_DATASET_LINK_HERE**
+> **https://www.kaggle.com/datasets/shreyapmaher/fruits-dataset-images**
 
 > **Note:** Replace the placeholder link above with the actual Kaggle dataset URL.
 
