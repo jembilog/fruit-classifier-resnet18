@@ -383,11 +383,9 @@ This project demonstrates:
 
 # Future Improvements
 
-- Fine-Tuning ResNet18
 - EfficientNet Implementation
 - MobileNet Comparison
 - DenseNet Comparison
-- Data Augmentation
 - Learning Rate Scheduler
 - Grad-CAM Visualization
 - ONNX Export
